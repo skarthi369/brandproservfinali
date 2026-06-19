@@ -1,0 +1,1 @@
+import{t as e}from"./index-DdqbBrUJ.js";var t=e();function n(){return(0,t.jsx)(`iframe`,{src:`/brand.html`,title:`BrandProServ`,style:{position:`fixed`,inset:0,width:`100vw`,height:`100dvh`,border:0,margin:0,padding:0,display:`block`}})}export{n as component};
